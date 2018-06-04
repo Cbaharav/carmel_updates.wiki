@@ -2,4 +2,3 @@ This tool can be used to visualize and manipulate data sets produced by Bifrost 
 
 [Poster Submitted to AGU Visual Poster Showcase Fall 2017](https://github.com/Cbaharav/carmel-updates/blob/master/FinalAGUPoster.pdf)
 
-/Users/baharav/helita/helita/sim/docs/FinalAGUPoster.png
